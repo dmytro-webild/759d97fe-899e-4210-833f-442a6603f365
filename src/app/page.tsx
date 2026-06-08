@@ -212,7 +212,7 @@ export default function LandingPage() {
         variant: "plain"}}
       tag="צרו קשר"
       title="בואו לבקר או להזמין!"
-      description="נשמח לשמוע מכם ולעמוד לשירותכם. אנחנו ממוקמים ברחוב הרא\"ה 123, רמת גן (ליד מרום נווה).\n\nשעות פעילות:\nא'-ה': 12:00-23:00\nו': 12:00-15:00\nמוצ\"ש: 19:00-23:00\nטלפון להזמנות: 03-1234567"
+      description={`נשמח לשמוע מכם ולעמוד לשירותכם. אנחנו ממוקמים ברחוב הרא"ה 123, רמת גן (ליד מרום נווה).\n\nשעות פעילות:\nא'-ה': 12:00-23:00\nו': 12:00-15:00\nמוצ"ש: 19:00-23:00\nטלפון להזמנות: 03-1234567`}
       imageSrc="http://img.b2bpic.net/free-photo/global-positioning-system-destination-marker-perforated-paper_53876-31042.jpg"
       imageAlt="מפת מיקום המסעדה"
       mediaAnimation="opacity"
